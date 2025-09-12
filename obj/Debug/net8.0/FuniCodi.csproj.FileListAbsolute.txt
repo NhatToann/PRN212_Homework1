@@ -1,0 +1,14 @@
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\bin\Debug\net8.0\FuniCodi.exe
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\bin\Debug\net8.0\FuniCodi.deps.json
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\bin\Debug\net8.0\FuniCodi.runtimeconfig.json
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\bin\Debug\net8.0\FuniCodi.dll
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\bin\Debug\net8.0\FuniCodi.pdb
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\FuniCodi.GeneratedMSBuildEditorConfig.editorconfig
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\FuniCodi.AssemblyInfoInputs.cache
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\FuniCodi.AssemblyInfo.cs
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\FuniCodi.csproj.CoreCompileInputs.cache
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\FuniCodi.dll
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\refint\FuniCodi.dll
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\FuniCodi.pdb
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\FuniCodi.genruntimeconfig.cache
+D:\1_F_Matierials\Kỳ 5\PRNN\FuniCodi\obj\Debug\net8.0\ref\FuniCodi.dll
